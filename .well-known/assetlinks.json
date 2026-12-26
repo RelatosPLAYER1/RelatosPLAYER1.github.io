@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.relatosplayer1.twa",
+        "sha256_cert_fingerprints": ["96:ED:E4:1E:C6:05:E7:96:30:B0:AD:99:01:58:83:06:CE:85:96:CC:49:15:EB:03:E8:99:0D:DE:D9:F1:DC:60"]
+      }
+    }]
